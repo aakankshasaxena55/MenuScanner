@@ -1,0 +1,19 @@
+<div class="modal" tabindex="-1" [ngClass]="{'show': show}" style="display: block;" *ngIf="show">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Admin Sign Up</h5>
+        <button type="button" class="btn-close" (click)="close()"></button>
+      </div>
+      <div class="modal-body">
+        <form (ngSubmit)="signup()">
+          <input type="text" [(ngModel)]="mobileNumber" name="mobileNumber" placeholder="Mobile Number" class="form-control mb-2" required />
+          <input type="text" [(ngModel)]="username" name="username" placeholder="Username" class="form-control mb-2" required />
+          <input type="password" [(ngModel)]="password" name="password" placeholder="Password" class="form-control mb-2" required />
+          <input type="email" [(ngModel)]="email" name="email" placeholder="Email" class="form-control mb-2" required />
+          <button type="submit" class="btn btn-success w-100">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

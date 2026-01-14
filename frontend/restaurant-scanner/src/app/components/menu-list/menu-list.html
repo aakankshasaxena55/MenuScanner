@@ -1,0 +1,16 @@
+<div class="menu-container">
+  <h1 class="menu-title">🍴 Our Restaurant Menu</h1>
+
+  <div *ngFor="let category of getCategories()" class="menu-category">
+    <h2 class="category-title">{{ category }}</h2>
+    <div class="menu-items">
+      <div *ngFor="let item of getItemsByCategory(category)" class="menu-card">
+        <div class="menu-card-header">
+          <span class="item-name">{{ item.name }}</span>
+          <span class="item-price">₹{{ item.price }}</span>
+        </div>
+        <p class="item-description">{{ item.description }}</p>
+      </div>
+    </div>
+  </div>
+</div>

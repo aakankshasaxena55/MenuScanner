@@ -1,0 +1,68 @@
+.menu-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff8f0;
+  border-radius: 10px;
+}
+
+.menu-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #b23a48;
+  margin-bottom: 30px;
+}
+
+.menu-category {
+  margin-bottom: 40px;
+}
+
+.category-title {
+  font-size: 1.8rem;
+  color: #333;
+  border-bottom: 2px solid #b23a48;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.menu-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  transition: transform 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu-card-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.item-name {
+  font-size: 1.2rem;
+  color: #222;
+}
+
+.item-price {
+  font-size: 1.2rem;
+  color: #b23a48;
+}
+
+.item-description {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #555;
+}

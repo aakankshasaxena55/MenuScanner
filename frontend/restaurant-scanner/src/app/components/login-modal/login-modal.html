@@ -1,0 +1,17 @@
+<div class="modal" tabindex="-1" [ngClass]="{'show': show}" style="display: block;" *ngIf="show">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Admin Login</h5>
+        <button type="button" class="btn-close" (click)="close()"></button>
+      </div>
+      <div class="modal-body">
+        <form (ngSubmit)="login()">
+          <input type="text" [(ngModel)]="username" name="username" placeholder="Username" class="form-control mb-2" required />
+          <input type="password" [(ngModel)]="password" name="password" placeholder="Password" class="form-control mb-2" required />
+          <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

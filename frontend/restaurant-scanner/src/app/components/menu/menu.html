@@ -1,0 +1,15 @@
+<button mat-raised-button color="primary" (click)="scanQrCode()">
+  <mat-icon>qr_code_scanner</mat-icon>
+  Scan QR
+</button>
+
+<zxing-scanner
+  *ngIf="scannerEnabled"
+  (scanSuccess)="onQrCodeResult($event)">
+</zxing-scanner>
+
+<div *ngIf="scannedItem">
+  <h3>{{ scannedItem.name }}</h3>
+  <p>{{ scannedItem.description }}</p>
+  <p>Price: {{ scannedItem.price | currency:'INR' }}</p>
+</div>
